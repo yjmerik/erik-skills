@@ -1,0 +1,17 @@
+# Cache
+*/cache/
+*/__pycache__/
+*.pyc
+.DS_Store
+
+# Output
+*.png
+*.mp3
+*.wav
+*.xlsx
+*.csv
+
+# Secrets
+*.token
+*.key
+*.env
